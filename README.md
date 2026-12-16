@@ -2,10 +2,6 @@
 
 TaxStats is UK accounting software with an accounting practice behind it. This plugin connects Claude to your business's books on TaxStats, so you can ask about your profit, cash, VAT and unpaid invoices, and have Claude prepare the everyday bookkeeping for you to approve.
 
-## Install
-
-Install TaxStats Instant from the Claude plugin directory.
-
 ## What it does
 
 - **Answers questions from your own books**: profit and loss, balance sheet, cash cover, VAT position, unpaid invoices and bills, uncategorised bank lines, deadlines, director's loan and dividends, Self Assessment tax so far, staff hours and holiday, and the documents you have sent us.
@@ -28,7 +24,7 @@ TaxStats Instant reports figures from your own books, including tax estimates as
 
 ## What it connects to and sends
 
-The plugin connects to one server, `https://instant.taxstats.co.uk/mcp`, run by TaxStats Ltd. You sign in with your own TaxStats login and choose what Claude may do: read your books, and optionally prepare changes for approval and answer questions and send messages. Claude sends that server the questions and figures you give it; the server reads and writes only the businesses your login can open, and records every call. Nothing else is fetched or run on your machine.
+The plugin connects to one server, [TaxStats Instant](https://instant.taxstats.co.uk/mcp), run by TaxStats Ltd. You sign in with your own TaxStats login and choose what Claude may do: read your books, and optionally prepare changes for approval and answer questions and send messages. Claude sends that server the questions and figures you give it; the server reads and writes only the businesses your login can open, and records every call. Nothing else is fetched or run on your machine.
 
 ## Who can use it
 
@@ -36,6 +32,6 @@ Any owner, admin or viewer of a business on TaxStats, whether you use TaxStats y
 
 ## Support
 
-Help: https://portal.taxstats.co.uk/claude
-Privacy: https://portal.taxstats.co.uk/legal/privacy-policy
-Contact: info@taxstats.co.uk
+Help: [TaxStats in Claude](https://portal.taxstats.co.uk/claude)
+Privacy: [privacy policy](https://portal.taxstats.co.uk/legal/privacy-policy)
+Contact: [contact us](https://portal.taxstats.co.uk/contact)
