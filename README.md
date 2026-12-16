@@ -4,11 +4,7 @@ TaxStats is UK accounting software with an accounting practice behind it. This p
 
 ## Install
 
-In Claude, add TaxStats Instant from the directory under **Customize**. In Claude Code:
-
-```
-/plugin install taxstats-instant --marketplace TaxStatsCloud/taxstats-instant
-```
+Install TaxStats Instant from the Claude plugin directory.
 
 ## What it does
 
