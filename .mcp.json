@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "taxstats-instant": {
+      "type": "http",
+      "url": "https://instant.taxstats.co.uk/mcp"
+    }
+  }
+}

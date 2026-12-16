@@ -1,0 +1,27 @@
+{
+  "name": "taxstats-instant",
+  "displayName": "TaxStats Instant",
+  "version": "2.0.0",
+  "description": "Instant, accurate accounting from Claude: ask about your business's profit, cash, VAT, bills, director's loan and tax, prepare invoices, quotes, bills, expenses, mileage and bank reconciliations for an owner or admin to approve in TaxStats, and answer your accountant's questions.",
+  "author": {
+    "name": "TaxStats Ltd",
+    "email": "info@taxstats.co.uk",
+    "url": "https://portal.taxstats.co.uk"
+  },
+  "homepage": "https://portal.taxstats.co.uk/claude",
+  "privacyPolicyUrl": "https://portal.taxstats.co.uk/legal/privacy-policy",
+  "termsOfServiceUrl": "https://portal.taxstats.co.uk/legal/terms",
+  "documentationUrl": "https://portal.taxstats.co.uk/claude",
+  "supportUrl": "https://portal.taxstats.co.uk/contact",
+  "repository": "https://github.com/TaxStatsCloud/taxstats-instant",
+  "license": "MIT",
+  "keywords": [
+    "accounting",
+    "bookkeeping",
+    "vat",
+    "making-tax-digital",
+    "uk",
+    "invoicing"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
