@@ -15,6 +15,10 @@ Install TaxStats Instant from the Claude plugin directory.
 
 It never files anything with HMRC or Companies House, never moves money, and never approves its own changes.
 
+## Not professional advice
+
+TaxStats Instant reports figures from your own books, including tax estimates as TaxStats works them out. This is information from the business's own records on TaxStats, not professional tax, accounting or legal advice. For advice on your own position, speak to a qualified accountant or tax adviser.
+
 ## Skills
 
 - `getting-started`: connect, choose your business, and see what you can ask.

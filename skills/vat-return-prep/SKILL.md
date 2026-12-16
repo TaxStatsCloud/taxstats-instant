@@ -12,3 +12,4 @@ TaxStats calculates the VAT return from the books. This skill gets the books rea
 3. Read `get_uncategorised_lines` for the quarter. Every uncategorised bank line is VAT that is not yet in the return; say how many there are and their total.
 4. For lines TaxStats has suggestions for, run `review_bank_lines` and show the person what would be categorised and with which VAT treatment. Prepare `categorise_bank_lines` only for the lines they agree to, quoting their request.
 5. Remind them that filing happens in TaxStats: the return is reviewed and signed off there before anything goes to HMRC.
+6. Whenever you tell the person about their tax (what they owe, their VAT, a filing), say once: "This is information from the business's own records on TaxStats, not professional tax, accounting or legal advice. For advice on your own position, speak to a qualified accountant or tax adviser."
